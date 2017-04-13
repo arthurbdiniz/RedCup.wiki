@@ -90,29 +90,27 @@ Uso de um banco de dados para a redução de custos de implementação
 
 
 
-*-> O sistema poderá fazer login e cadastro de usuários;
-*-> O Usuário pode trocar e recuperar a senha;
-*-> Poderá redefinir o email padrão;
-*-> Poderá criar um tópico de anúncio contendo os tickets, descrição, telefone, e mail;
-*-> Poderá editar o anuncio e todos seus elementos (tickets, telefone …);
-*-> Será permitido a exclusão de um anúncio;
-*-> Poderá inserir imagens do tickets e alterá las;
-*-> Poderá acessar seu perfil;
-*-> É permitido ao usuário adicionar foto de perfil;
-*-> Será possível ao usuário compartilhar conteúdo com seus amigos;
-*-> Poderá mandar qualquer tipo de dúvidas ou sugestões para os desenvolvedores;
+* O sistema poderá fazer login e cadastro de usuários;
+* O Usuário pode trocar e recuperar a senha;
+* Poderá redefinir o email padrão;
+* Poderá criar um tópico de anúncio contendo os tickets, descrição, telefone, e mail;
+* Poderá editar o anuncio e todos seus elementos (tickets, telefone …);
+* Será permitido a exclusão de um anúncio;
+* Poderá inserir imagens do tickets e alterá las;
+* Poderá acessar seu perfil;
+* É permitido ao usuário adicionar foto de perfil;
+* Será possível ao usuário compartilhar conteúdo com seus amigos;
+* Poderá mandar qualquer tipo de dúvidas ou sugestões para os desenvolvedores;
 
 # Não-Funcionais
 
-
-
-*-> O sistema deverá acessar o banco de dados e inserir informações dos usuários;
-*-> Deverá mandar uma mensagem de e mail, confirmando a participação do usuário
+* O sistema deverá acessar o banco de dados e inserir informações dos usuários;
+* Deverá mandar uma mensagem de e mail, confirmando a participação do usuário
  no aplicativo;
-*-> O sistema deverá acessar a câmera ou a galeria de fotos, para que o usuário adicione imagens dos tickets no anúncio;
-*-> O sistema deverá ser implementado em java;
-*-> O sistema deverá ser capaz de excluir usuários como bem entender; 
-*-> E poderá excluir anúncios que seja impróprios ou que não siga o padrão do aplicativo;
+* O sistema deverá acessar a câmera ou a galeria de fotos, para que o usuário adicione imagens dos tickets no anúncio;
+* O sistema deverá ser implementado em java;
+* O sistema deverá ser capaz de excluir usuários como bem entender; 
+* E poderá excluir anúncios que seja impróprios ou que não siga o padrão do aplicativo;
 
 
 
