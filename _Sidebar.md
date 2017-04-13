@@ -6,7 +6,7 @@
 
 ## Ponto de Controle 01
 
-* :white_check_mark: [Descrição Projeto]()
+* :white_check_mark: [Descrição Projeto](https://github.com/arthurbdiniz/RedCup/wiki/Descri%C3%A7%C3%A3o)
 * :white_check_mark: [Metodologia]()
 * :white_check_mark: [Pruduct Backlog]()
 * :white_check_mark: [Canvas]()
