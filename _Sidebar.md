@@ -10,7 +10,7 @@
 * :white_check_mark: [Metodologia](https://github.com/arthurbdiniz/RedCup/wiki/Metodologia)
 * :ballot_box_with_check: [Pruduct Backlog]()
 * :white_check_mark: [Canvas](https://github.com/arthurbdiniz/RedCup/wiki/Canvas)
-* :white_check_mark: [Cronograma]()
+* :white_check_mark: [Cronograma](https://github.com/arthurbdiniz/RedCup/wiki/Cronograma)
 
 
 ## Ponto de Controle 02
