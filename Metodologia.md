@@ -17,8 +17,15 @@
 
 |           Riscos                |                  Impactos                    | 
 |:-------------------------------:|:--------------------------------------------:|
-|       Ausência de conhecimento na tecnologia escolhida  | Atraso na entrega do projeto, desmotivação dos membros da equipe    | 
 
+|Ausência de conhecimento na tecnologia escolhida | Atraso na entrega do projeto, desmotivação dos membros da equipe    | 
+
+| Desmotivação dos membros da equipe | Baixa produtividade, desistência do projeto|
+
+| Mudança nos requisitos | Entrega de software que não corresponde aos requisitos.
+Sobrecarga de trabalho próximo a data de entrega|
+
+| Falta/falha de comunicação entre os integrantes | Baixa produtividade, ausência de troca de conhecimentos|
 
 
 <p align="justify"> &emsp;&emsp;Com base na análise destes riscos, buscou-se minimizar-los através da escolha de uma metodologia de desenvolvimento que provesse estratégias para mitigá-los.</p>
