@@ -57,6 +57,13 @@ Cada uma delas tem características próprias que a diferenciam das demais. O pr
 | Time de desenvolvimento    | Equipe RedCup  |
 
 
+| Reponsabilidades |                                                                                                                                                                                                    |
+|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Product Owner    | Gerenciar, ordenar e priorizar o product backlog                                                                                                                                                   |
+| Scrum Master     | Garantir que as práticas do Scrum sejam seguidas pelo time.Remover impedimentos que dificultam o progresso do timeDivulgar o Scrum ao time, de modo a passar o conhecimento a cerca da metodologia |
+| Time             | Produzir o software conforme o product backlog, acrescentando valor a cada Sprint através do incremento de softwareAuto-organização e alinhamento com as metas e objetivos do projeto              |
+
+
 ## Sprints
 
 <p align="justify"> &emsp;&emsp;
