@@ -43,16 +43,20 @@ As metodologias ágeis em geral tem como principal objetivo garantir a entrega d
 ## Sprints
 
 <p align="justify"> &emsp;&emsp;
-As Sprints serão curtas e terão duração de duas semanas. Antes de cada Sprint o time irá fazer a reunião de planejamento da Sprint onde serão definidos:
-*Objetivo da Sprint
-*O time irá selecionar os itens do product backlog que serão desenvolvidos na Sprint, criando assim o backlog da Sprint
-*Na Sprint 0, o time irá pontuar as histórias de usuário utilizando o planning poker
+As Sprints serão curtas e terão duração de duas semanas. Antes de cada Sprint o time irá fazer a reunião de planejamento da Sprint onde serão definidos:</p>
 
+* Objetivo da Sprint
+* O time irá selecionar os itens do product backlog que serão desenvolvidos na Sprint, criando assim o backlog da Sprint
+* Na Sprint 0, o time irá pontuar as histórias de usuário utilizando o planning poker
+
+<p align="justify"> &emsp;&emsp;
 Durante a Sprint, o time deverá ter a reunião diária (daily meeting), para que o time possa alinhar suas atividades e se planejar. Em teoria a reunião diária deve ser de no máximo 15 minutos, presencial. Porém em virtude do conflito de horários, a reunião diária pode esporadicamente, ser realizada via Hangouts, Skype, Slack ou outro mecanismo que o time escolher.
 
 Após o término da Sprint o time irá realizar a reunião de revisão da Sprint, para analisar o desempenho da Sprint e listar os problemas que ocorreram na Sprint e levantar possíveis	 melhorias para a próxima Sprint
 
 
 </p>
+
+
 
 
