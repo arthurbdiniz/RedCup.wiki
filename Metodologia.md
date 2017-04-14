@@ -2,7 +2,7 @@
 
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
-| 13/04/2017 |   1.0  | Criação do Documento         | Nicaçio Arruda |
+| 13/04/2017 |   1.0  | Criação do Documento         | Nicacio Arruda |
 
 
 ***
@@ -53,7 +53,7 @@ Cada uma delas tem características próprias que a diferenciam das demais. O pr
 | Papeis                     |                |
 |----------------------------|----------------|
 | Product Owner              | Equipe RedCup  |
-| Scrum MasterNicácio Arruda | Nicácio Arruda |
+| Scrum Master               | Nicácio Arruda |
 | Time de desenvolvimento    | Equipe RedCup  |
 
 
