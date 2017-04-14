@@ -28,9 +28,10 @@ Cada uma delas tem características próprias que a diferenciam das demais. O pr
 As metodologias ágeis em geral tem como principal objetivo garantir a entrega do produto, em um menor prazo e com maior qualidade. Dentre as metodologias ágeis, equipe de desenvolvimento do projeto RedCup optou pela metodologia Scrum. </p>
 
 
-# Metodologia Scrum
+## Metodologia Scrum
 
 <p align="justify"> &emsp;&emsp;A metodologia Scrum possui as seguintes características:</p>
+
 * Aumento da comunicação e integração do time
 * Entrega rápida e contínua de valor (software funcionando)
 * Rapidez na tomada de decisão
@@ -39,7 +40,7 @@ As metodologias ágeis em geral tem como principal objetivo garantir a entrega d
 * Melhora contínua do processo de desenvolvimento
 
 
-# Sprints
+## Sprints
 
 <p align="justify"> &emsp;&emsp;
 As Sprints serão curtas e terão duração de duas semanas. Antes de cada Sprint o time irá fazer a reunião de planejamento da Sprint onde serão definidos:
