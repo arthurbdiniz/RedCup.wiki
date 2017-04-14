@@ -31,12 +31,12 @@ As metodologias ágeis em geral tem como principal objetivo garantir a entrega d
 # Metodologia Scrum
 
 <p align="justify"> &emsp;&emsp;A metodologia Scrum possui as seguintes características:</p>
-*Aumento da comunicação e integração do time
-*Entrega rápida e contínua de valor (software funcionando)
-*Rapidez na tomada de decisão
-*Resposta rápida a mudanças
-*Cooperação entre os envolvidos
-*Melhora contínua do processo de desenvolvimento
+* Aumento da comunicação e integração do time
+* Entrega rápida e contínua de valor (software funcionando)
+* Rapidez na tomada de decisão
+* Resposta rápida a mudanças
+* Cooperação entre os envolvidos
+* Melhora contínua do processo de desenvolvimento
 
 
 # Sprints
