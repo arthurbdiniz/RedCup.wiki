@@ -35,7 +35,7 @@ Cada uma delas tem características próprias que a diferenciam das demais. O pr
 
 ## Metodologia Scrum
 
-<p align="justify"> &emsp;&emsp;A metodologia Scrum possui as seguintes características:</p>
+<p align="justify"> A metodologia Scrum possui as seguintes características:</p>
 
 * Aumento da comunicação e integração do time
 * Entrega rápida e contínua de valor (software funcionando)
