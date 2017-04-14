@@ -8,7 +8,7 @@
 
 * :white_check_mark: [Descrição Projeto](https://github.com/arthurbdiniz/RedCup/wiki/Descri%C3%A7%C3%A3o)
 * :white_check_mark: [Metodologia](https://github.com/arthurbdiniz/RedCup/wiki/Metodologia)
-* :ballot_box_with_check: [Pruduct Backlog](https://github.com/arthurbdiniz/RedCup/wiki/Product-Backlog)
+* :white_check_mark: [Pruduct Backlog](https://github.com/arthurbdiniz/RedCup/wiki/Product-Backlog)
 * :white_check_mark: [Canvas](https://github.com/arthurbdiniz/RedCup/wiki/Canvas)
 * :white_check_mark: [Cronograma](https://github.com/arthurbdiniz/RedCup/wiki/Cronograma)
 
