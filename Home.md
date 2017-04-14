@@ -11,8 +11,7 @@ O projeto foi desenvolvido primeiramente para plataforma android, feito com o au
 ### Desenvolvimento
 |               Nome               |               Email               |       GitHub       |
 |:--------------------------------:|:---------------------------------:|:------------------:|
-|  Ana Carolina Carvalho da Silva    | [anacarolinacsilva@outlook.com]() |   [@anacarolcs](https://github.com/anacarolcs)  |
+|  Ana Carolina Carvalho da Silva  | [anacarolinacsilva@outlook.com]() |   [@anacarolcs](https://github.com/anacarolcs)     |
 |       Arthur Barbosa Diniz       |     [arthurbdiniz@gmail.com]()    |  [@arthurbdiniz](https://github.com/arthurbdiniz) |
-|      Bruno Oliveira Dantas       |     |     |
-| Nicaçio Arruda Bezerra Neto |     |     |
-
+|      Bruno Oliveira Dantas       |     [oliveiradantas96@gmail.com]()|     |
+| Nicacio Arruda Bezerra Neto      |  [nicacionetobsb@gmail.com]()     |   [@nicacioneto](https://github.com/nicacioneto)   |
