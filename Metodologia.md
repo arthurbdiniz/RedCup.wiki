@@ -13,9 +13,11 @@
 # Metodologia de desenvolvimento
 
 <p align="justify"> &emsp;&emsp;A equipe RedCup necessita de uma metodologia que proporcione alta produtividade de software e a redução dos riscos. A alta produtividade se deve ao fato da data de entrega do projeto e de seus pontos de controle. O projeto possui alguns riscos conhecidos, descritos na tabela 1:</p>
-|    Riscos    | Impactos |                                                                                     |
-|:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
-|  |   |
+
+
+|           Riscos                |                  Impactos                    | 
+|:-------------------------------:|:--------------------------------------------:|
+|                                 |                    1.0                       | 
 
 
 <p align="justify"> &emsp;&emsp;Com base na análise destes riscos, buscou-se minimizar-los através da escolha de uma metodologia de desenvolvimento que provesse estratégias para mitigá-los.
