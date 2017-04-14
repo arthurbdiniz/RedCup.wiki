@@ -14,5 +14,8 @@ A visão que tivemos é que, atualmente não possui uma plataforma própria para
 O projeto foi desenvolvido primeiramente para plataforma android, feito com o auxílio da ferramenta android Studio,  sendo facilmente expansível para web, podendo ser de fácil acesso para qualquer pessoa.
 </p>
 
+![name](https://cloud.githubusercontent.com/assets/18387694/25049804/fe78130c-2119-11e7-9be1-9a087c7a9c07.png)
+
+
 ![17pnlyd58idtdjpg](https://cloud.githubusercontent.com/assets/18387694/25049789/e975ffb4-2119-11e7-875d-1a3f5dc7dbdd.jpg)
 
