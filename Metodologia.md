@@ -20,12 +20,15 @@
 |       Ausência de conhecimento na tecnologia escolhida  | Atraso na entrega do projeto, desmotivação dos membros da equipe    | 
 
 
-<p align="justify"> &emsp;&emsp;Com base na análise destes riscos, buscou-se minimizar-los através da escolha de uma metodologia de desenvolvimento que provesse estratégias para mitigá-los.</p>
 
-<p align="justify">No ramo da Engenharia de Software, existem diversas metodologias de desenvolvimento, dentre elas pode-se citar os processos cascata, iterativo, espiral, incremental, entre outros. 
+<p align="justify"> &emsp;&emsp; &emsp;&emsp;Com base na análise destes riscos, buscou-se minimizar-los através da escolha de uma metodologia de desenvolvimento que provesse estratégias para mitigá-los.</p>
+
+
+<p align="justify"> &emsp;&emsp;No ramo da Engenharia de Software, existem diversas metodologias de desenvolvimento, dentre elas pode-se citar os processos cascata, iterativo, espiral, incremental, entre outros. 
 Cada uma delas tem características próprias que a diferenciam das demais. O projeto RedCup é um projeto pequeno, de cunho acadêmico/experimental,  essas características juntamente com a análise dos riscos favorecem a escolha de metodologias ágeis de desenvolvimento.</p>
 
-<p align="justify">As metodologias ágeis em geral tem como principal objetivo garantir a entrega do produto, em um menor prazo e com maior qualidade. Dentre as metodologias ágeis, equipe de desenvolvimento do projeto RedCup optou pela metodologia Scrum. </p>
+
+<p align="justify"> &emsp;&emsp;As metodologias ágeis em geral tem como principal objetivo garantir a entrega do produto, em um menor prazo e com maior qualidade. Dentre as metodologias ágeis, equipe de desenvolvimento do projeto RedCup optou pela metodologia Scrum. </p>
 
 
 ## Metodologia Scrum
