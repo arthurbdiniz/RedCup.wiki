@@ -17,7 +17,7 @@
 
 |           Riscos                |                  Impactos                    | 
 |:-------------------------------:|:--------------------------------------------:|
-|                                 |                    1.0                       | 
+|       Ausência de conhecimento na tecnologia escolhida  | Atraso na entrega do projeto, desmotivação dos membros da equipe    | 
 
 
 <p align="justify"> &emsp;&emsp;Com base na análise destes riscos, buscou-se minimizar-los através da escolha de uma metodologia de desenvolvimento que provesse estratégias para mitigá-los.
