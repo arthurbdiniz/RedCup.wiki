@@ -44,6 +44,11 @@ Cada uma delas tem características próprias que a diferenciam das demais. O pr
 * Cooperação entre os envolvidos
 * Melhora contínua do processo de desenvolvimento
 
+# Diagrama Scrum
+
+![systemsplus-scrum-image-](https://cloud.githubusercontent.com/assets/18387694/25048876/3bc6311c-2115-11e7-8ec6-e3e27423cbb3.jpg)
+
+
 
 ## Sprints
 
