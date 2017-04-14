@@ -21,7 +21,7 @@
 
 
 
-<p align="justify"> &emsp;&emsp; &emsp;&emsp;Com base na análise destes riscos, buscou-se minimizar-los através da escolha de uma metodologia de desenvolvimento que provesse estratégias para mitigá-los.</p>
+<p align="justify"> &emsp;&emsp;Com base na análise destes riscos, buscou-se minimizar-los através da escolha de uma metodologia de desenvolvimento que provesse estratégias para mitigá-los.</p>
 
 
 <p align="justify"> &emsp;&emsp;No ramo da Engenharia de Software, existem diversas metodologias de desenvolvimento, dentre elas pode-se citar os processos cascata, iterativo, espiral, incremental, entre outros. 
@@ -53,9 +53,10 @@ As Sprints serão curtas e terão duração de duas semanas. Antes de cada Sprin
 * Na Sprint 0, o time irá pontuar as histórias de usuário utilizando o planning poker
 
 <p align="justify"> &emsp;&emsp;
-Durante a Sprint, o time deverá ter a reunião diária (daily meeting), para que o time possa alinhar suas atividades e se planejar. Em teoria a reunião diária deve ser de no máximo 15 minutos, presencial. Porém em virtude do conflito de horários, a reunião diária pode esporadicamente, ser realizada via Hangouts, Skype, Slack ou outro mecanismo que o time escolher.
+Durante a Sprint, o time deverá ter a reunião diária (daily meeting), para que o time possa alinhar suas atividades e se planejar. Em teoria a reunião diária deve ser de no máximo 15 minutos, presencial. Porém em virtude do conflito de horários, a reunião diária pode esporadicamente, ser realizada via Hangouts, Skype, Slack ou outro mecanismo que o time escolher.</p>
 
-Após o término da Sprint o time irá realizar a reunião de revisão da Sprint, para analisar o desempenho da Sprint e listar os problemas que ocorreram na Sprint e levantar possíveis	 melhorias para a próxima Sprint
+
+<p align="justify"> &emsp;&emsp;Após o término da Sprint o time irá realizar a reunião de revisão da Sprint, para analisar o desempenho da Sprint e listar os problemas que ocorreram na Sprint e levantar possíveis	 melhorias para a próxima Sprint
 
 
 </p>
