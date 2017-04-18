@@ -20,9 +20,5 @@
 
 ![name](https://cloud.githubusercontent.com/assets/18387694/25049804/fe78130c-2119-11e7-9be1-9a087c7a9c07.png)
 
-
-![bg](https://cloud.githubusercontent.com/assets/18387694/25136499/849e69ea-242b-11e7-9984-91a4ebd9e481.png)
-
-
 ![17pnlyd58idtdjpg](https://cloud.githubusercontent.com/assets/18387694/25049789/e975ffb4-2119-11e7-875d-1a3f5dc7dbdd.jpg)
 
