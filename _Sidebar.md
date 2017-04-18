@@ -1,9 +1,5 @@
 # RedCup
 
-
-
-
-
 ## Ponto de Controle 01
 
 * :white_check_mark: [Descrição Projeto](https://github.com/arthurbdiniz/RedCup/wiki/Descri%C3%A7%C3%A3o)
