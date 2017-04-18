@@ -16,11 +16,11 @@
 ## Ponto de Controle 02
 
 
-* :white_check_mark: [Plane Sprint]()
-* :white_check_mark: [Diagrama de Classe]()
-* :white_check_mark: [Burn Down]()
-* :white_check_mark: []()
-* :white_check_mark: []()
+* :ballot_box_with_check: [Plane Sprint]()
+* :ballot_box_with_check: [Diagrama de Classe]()
+* :ballot_box_with_check: [Burn Down]()
+* :ballot_box_with_check: [Quadro de Pareamento]()
+* :ballot_box_with_check: [Velocity]()
 
 
 
