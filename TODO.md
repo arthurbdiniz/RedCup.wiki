@@ -27,6 +27,7 @@
 
 
 * Abrir App na google play para avaliação
+* Curtir/Salvar um ticket
 * Armazenar Foto Ticket
 * Armazenar Foto Usuario
 * Adds/ Anuncios
