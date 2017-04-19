@@ -11,7 +11,7 @@
 
 ## Ponto de Controle 02
 
-
+* :ballot_box_with_check: [TODO]()
 * :ballot_box_with_check: [Plane Sprint]()
 * :ballot_box_with_check: [Diagrama de Classe]()
 * :ballot_box_with_check: [Burn Down]()
