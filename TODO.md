@@ -15,14 +15,23 @@
 * Login com Facebook
 * Denunciar Ticket, por nome indevido, falsificação(abre uma aba de e-mail do Google para enviar e-mail para os desenvolvedores)
 * Splash Screen
+* Fazer teste da Funcionalidades Implementadas
+* Deploy Continuo Google Play
+
 
 ## Sprint 3
 
 * Abrir App na google play para avaliação
 * Armazenar Foto Ticket
 * Armazenar Foto Usuario
+* Fazer teste da Funcionalidades Implementadas
+* Deploy Continuo Google Play
 
 
 ## Sprint 4
 
 * Chat do App
+* Fazer teste da Funcionalidades Implementadas
+* Deploy Continuo Google Play
+
+## Sprint 5
