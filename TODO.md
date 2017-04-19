@@ -28,6 +28,7 @@
 
 * Abrir App na google play para avaliação
 * Curtir/Salvar um ticket
+* Filtro de Ticket
 * Armazenar Foto Ticket
 * Armazenar Foto Usuario
 * Adds/ Anuncios
@@ -38,6 +39,7 @@
 ## Sprint 4
 
 * Chat do App
+* CEP Busca sua Localização ou Localizacao do GPS do celular
 * Fazer teste da Funcionalidades Implementadas
 * Deploy Continuo Google Play
 
