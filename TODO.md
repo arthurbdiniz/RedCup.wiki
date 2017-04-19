@@ -14,6 +14,7 @@
 * Login com Google 
 * Login com Facebook
 * Denunciar Ticket, por nome indevido, falsificação(abre uma aba de e-mail do Google para enviar e-mail para os desenvolvedores)
+* Splash Screen
 
 ## Sprint 3
 
