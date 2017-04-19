@@ -1,4 +1,4 @@
-#1. Planejamento da Sprint
+# 1. Planejamento da Sprint
 
 ## 1.1 Backlog da Sprint
 As histórias de usuário escolhidas para essa sprint são essenciais para o início do desenvolvimento do software. As funcionalidades abaixo descritas são pré-requisito para o desenvolvimento das demais funcionalidades;
