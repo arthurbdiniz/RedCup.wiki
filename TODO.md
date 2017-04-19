@@ -19,7 +19,7 @@
 
 * Abrir App na google play para avaliação
 * Armazenar Foto Ticket
-* Armazenar Foto Ususario
+* Armazenar Foto Usuario
 
 
 ## Sprint 4
