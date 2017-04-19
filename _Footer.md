@@ -1,5 +1,5 @@
 <p align="center">
   <div class="footer">
-            &copy; Example Stack Footer
+            &copy; RedCup
         </div>
 </p>
