@@ -17,6 +17,7 @@
 * Denunciar Ticket, por nome indevido, falsificação(abre uma aba de e-mail do Google para enviar e-mail para os desenvolvedores)
 * Splash Screen
 * Campo de Pesquisa
+* Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc)
 * Categorias de Tickets
 * Fazer teste da Funcionalidades Implementadas
 * Deploy Continuo Google Play
