@@ -2,7 +2,11 @@
 ## Sprint 1
 * Compartilhar Ticket
 * Compartilhar App
+* Mudar logo(já exite uma parecida na Google Play)
 * Abrir contato pessoa no WPP(Uso do wpp como char primeiramente)
+* Rodar Travis no Projeto
+* Fazer teste da Funcionalidades ja Implementadas
+* Deploy Google Play
 
 ## Sprint 2
 
