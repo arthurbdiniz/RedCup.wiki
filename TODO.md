@@ -1,6 +1,6 @@
 
 ## Sprint 1
-* Compartilhar Ticket
+* :ballot_box_with_check:[Compartilhar Ticket]
 * Compartilhar App
 * Mudar logo(já exite uma parecida na Google Play)
 * Abrir contato pessoa no WPP(Uso do wpp como char primeiramente)
