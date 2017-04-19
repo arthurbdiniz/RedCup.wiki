@@ -4,8 +4,9 @@
 * Compartilhar App
 * Mudar logo(já exite uma parecida na Google Play)
 * Abrir contato pessoa no WPP(Uso do wpp como char primeiramente)
+* Refatorar MVC/Codigo
+* Fazer teste da Funcionalidades já Implementadas
 * Rodar Travis no Projeto
-* Fazer teste da Funcionalidades ja Implementadas
 * Deploy Google Play
 
 ## Sprint 2
