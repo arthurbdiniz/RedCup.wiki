@@ -124,3 +124,14 @@ Para que eu possa logar com outra conta
 **Critérios de aceitação:**
 * Verificar se o usuário tem cadastro;
 * Verificar se o usuário está logado;
+
+### US11 - Chat
+
+**Como** Usuário
+
+**Desejo** me comunicar com os usuários do aplicativo através de um chat
+Para que eu possa trocar mensagens com os usuários em tempo real
+
+**Critérios de aceitação:**
+* O chat deve permitir a visualização do status dos participantes
+* O chat deve armazenar as mensagens trocadas
