@@ -1,11 +1,11 @@
 
 ## Sprint 1
 * :ballot_box_with_check: Compartilhar Ticket
-* :ballot_box_with_check: Compartilhar App
+* :white_check_mark:      Compartilhar App
 * :ballot_box_with_check: Campo de Pesquisa
-* :ballot_box_with_check: Formatação dos campos de Telefone e CEP
-* :ballot_box_with_check: Ligar para o criador do Ticket
-* :ballot_box_with_check: Mandar SMS para o criador do Ticket
+*:white_check_mark:       Formatação dos campos de Telefone e CEP
+*:white_check_mark:       Ligar para o criador do Ticket
+*:white_check_mark:       Mandar SMS para o criador do Ticket
 * :ballot_box_with_check: Mudar logo(já exite uma parecida na Google Play)
 * :ballot_box_with_check: Refatorar MVC/Codigo
 * :ballot_box_with_check: Verificação de Campos de texto e data(Usuario não pode deixar nenhum campo vazio no login e nem quando criar um Ticket para nao ficar vazio no array list, fazer isso com exceção)
