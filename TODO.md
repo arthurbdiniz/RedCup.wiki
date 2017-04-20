@@ -6,7 +6,6 @@
 * :ballot_box_with_check: Ligar para o criador do Ticket
 * :ballot_box_with_check: Mandar SMS para o criador do Ticket
 * :ballot_box_with_check: Mudar logo(já exite uma parecida na Google Play)
-* :ballot_box_with_check: Abrir contato pessoa no WPP(Uso do wpp como char primeiramente)
 * :ballot_box_with_check: Refatorar MVC/Codigo
 * :ballot_box_with_check: Verificação de Campos de texto e data(Usuario não pode deixar nenhum campo vazio no login e nem quando criar um Ticket para nao ficar vazio no array list, fazer isso com exceção)
 * :ballot_box_with_check: Fazer teste da Funcionalidades já Implementadas
