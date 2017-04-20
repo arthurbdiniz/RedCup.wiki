@@ -2,6 +2,7 @@
 ## Sprint 1
 * :ballot_box_with_check: Compartilhar Ticket
 * :ballot_box_with_check: Compartilhar App
+* :ballot_box_with_check: Campo de Pesquisa
 * :ballot_box_with_check: Mudar logo(já exite uma parecida na Google Play)
 * :ballot_box_with_check: Abrir contato pessoa no WPP(Uso do wpp como char primeiramente)
 * :ballot_box_with_check: Refatorar MVC/Codigo
@@ -16,7 +17,6 @@
 * :ballot_box_with_check: Login com Facebook
 * :ballot_box_with_check: Denunciar Ticket, por nome indevido, falsificação(abre uma aba de e-mail do Google para enviar e-mail para os desenvolvedores)
 * :ballot_box_with_check: Splash Screen
-* :ballot_box_with_check: Campo de Pesquisa
 * :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc)
 * :ballot_box_with_check: Categorias de Tickets
 * :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
