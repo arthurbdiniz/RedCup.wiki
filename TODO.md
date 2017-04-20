@@ -3,6 +3,7 @@
 * :ballot_box_with_check: Compartilhar Ticket
 * :ballot_box_with_check: Compartilhar App
 * :ballot_box_with_check: Campo de Pesquisa
+* :ballot_box_with_check: Formatação dos campos de Telefone e CEP
 * :ballot_box_with_check: Ligar para o criador do Ticket
 * :ballot_box_with_check: Mandar SMS para o criador do Ticket
 * :ballot_box_with_check: Mudar logo(já exite uma parecida na Google Play)
