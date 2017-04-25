@@ -1,6 +1,6 @@
 # RedCup
 
-![redcup logo](https://cloud.githubusercontent.com/assets/18387694/25049773/cca8ccfe-2119-11e7-9c8c-d7c6d6f6dbc1.png)
+![redcup logo v3](https://cloud.githubusercontent.com/assets/18387694/25388795/2cc2b026-29a5-11e7-9095-37ccdc9c4fdd.png)
 
 
 <p align="justify"> &emsp;&emsp; O Red Cup trabalha com a revenda de ingressos de show, festa e diversos eventos, sendo assim, funciona como um mediador, que liga o vendedor ao comprador. O nome teve inspiração nas festas americanas que, usualmente utiliza copos vermelhos para as bebidas. Esse copo possui várias demarcações em seu corpo, que representa o ideal para tomar se cada tipo de bebidas diferentes. Sendo assim, levando em consideração este conceito, o projeto RedCup busca atingir todos os públicos possíveis.
