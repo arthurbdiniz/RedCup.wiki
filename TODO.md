@@ -7,8 +7,6 @@
 * :white_check_mark:       Mudar logo(já exite uma parecida na Google Play)
 * :white_check_mark:       Busca sua Localização pelo CEP
 * :white_check_mark:       Compartilhar App
-
-
 * :ballot_box_with_check:  Campo de Pesquisa
 * :ballot_box_with_check:  Compartilhar Ticket
 * :ballot_box_with_check:  Refatorar MVC/Codigo
