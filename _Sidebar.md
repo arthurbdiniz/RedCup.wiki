@@ -13,6 +13,7 @@
 
 * :ballot_box_with_check: [TODO](https://github.com/arthurbdiniz/RedCup/wiki/TODO)
 * :ballot_box_with_check: [Plane Sprint]()
+* :ballot_box_with_check: [Prototipo]()
 * :ballot_box_with_check: [Diagrama de Classe]()
 * :ballot_box_with_check: [Burn Down]()
 * :ballot_box_with_check: [Quadro de Pareamento]()
