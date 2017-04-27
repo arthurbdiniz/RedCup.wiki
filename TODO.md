@@ -8,9 +8,9 @@
 * :white_check_mark:       Busca sua Localização pelo CEP
 * :white_check_mark:       Compartilhar App
 * :white_check_mark:       Campo de Pesquisa
-* :ballot_box_with_check:  Verificação de Campos de texto e data
-* :ballot_box_with_check:  Fazer teste da Funcionalidades já Implementadas
+* :white_check_mark:       Verificação de Campos de texto e data
 * :white_check_mark:       Rodar Travis no Projeto
+* :ballot_box_with_check:  Fazer teste da Funcionalidades já Implementadas
 * :ballot_box_with_check:  Deploy Google Play
 
 ## Sprint 2
