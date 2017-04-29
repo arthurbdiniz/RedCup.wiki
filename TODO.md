@@ -10,7 +10,7 @@
 * :white_check_mark:       Campo de Pesquisa
 * :white_check_mark:       Verificação de Campos de texto e data
 * :white_check_mark:       Rodar Travis no Projeto
-* :ballot_box_with_check:  Fazer teste da Funcionalidades já Implementadas
+* :white_check_mark:       Fazer teste da Funcionalidades já Implementadas
 * :ballot_box_with_check:  Deploy Google Play
 
 ## Sprint 2
