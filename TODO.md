@@ -9,6 +9,7 @@
 * :white_check_mark:       Compartilhar App
 * :white_check_mark:       Campo de Pesquisa
 * :white_check_mark:       Verificação de Campos de texto e data
+* :white_check_mark:       Modificar Design do Floating Button;
 * :white_check_mark:       Rodar Travis no Projeto
 * :white_check_mark:       Fazer teste da Funcionalidades já Implementadas
 * :white_check_mark:       Deploy Google Play
@@ -20,7 +21,6 @@
 * :ballot_box_with_check: Compartilhar Ticket
 * :ballot_box_with_check: Esconder a NavBar ao dar scroll
 * :ballot_box_with_check: Esconder a Floating Button ao dar scroll
-* :ballot_box_with_check: Modificar Design do Floating Button;
 * :ballot_box_with_check: Verificar Se a data do evento foi colocada
 * :ballot_box_with_check: Aumentar botao de Data e deixar a view do que foi inserido embaixo do Botao
 * :ballot_box_with_check: Formatar Field CEP (xxxxx-xxx)
