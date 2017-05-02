@@ -11,7 +11,7 @@
 * :white_check_mark:       Verificação de Campos de texto e data
 * :white_check_mark:       Rodar Travis no Projeto
 * :white_check_mark:       Fazer teste da Funcionalidades já Implementadas
-* :ballot_box_with_check:  Deploy Google Play
+* :white_check_mark:       Deploy Google Play
 
 ## Sprint 2
 
