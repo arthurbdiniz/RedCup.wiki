@@ -16,21 +16,21 @@
 
 ## Sprint 2
 
-* :ballot_box_with_check: Login com Google 
-* :ballot_box_with_check: Login com Facebook
-* :ballot_box_with_check: Compartilhar Ticket
-* :ballot_box_with_check: Esconder a NavBar ao dar scroll
-* :ballot_box_with_check: Esconder a Floating Button ao dar scroll
-* :ballot_box_with_check: Verificar Se a data do evento foi colocada
-* :ballot_box_with_check: Aumentar botao de Data e deixar a view do que foi inserido embaixo do Botao
-* :ballot_box_with_check: Formatar Field CEP (xxxxx-xxx)
-* :ballot_box_with_check: Ao ser Digtado o CEP Mostrar a localização do Endereço logo embaixo em uma TextView
-* :ballot_box_with_check: Denunciar Ticket, por nome indevido, falsificação(abre uma aba de e-mail do Google para enviar e-mail para os desenvolvedores)
-* :ballot_box_with_check: Splash Screen
-* :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc)
-* :ballot_box_with_check: Categorias de Tickets
-* :ballot_box_with_check:  Refatorar MVC/Codigo
-* :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
+* :ballot_box_with_check: Login com Google DINIZ
+* :ballot_box_with_check: Login com Facebook BRUNO
+* :ballot_box_with_check: Compartilhar Ticket DINIZ
+* :ballot_box_with_check: Esconder a NavBar ao dar scroll BRUNO
+* :ballot_box_with_check: Esconder a Floating Button ao dar scroll DINIZ
+* :ballot_box_with_check: Verificar Se a data do evento foi colocada BRUNO
+* :ballot_box_with_check: Aumentar botao de Data e deixar a view do que foi inserido embaixo do Botao DINIZ
+* :ballot_box_with_check: Formatar Field CEP (xxxxx-xxx) ->DINIZ
+* :ballot_box_with_check: Ao ser Digtado o CEP Mostrar a localização do Endereço logo embaixo em uma TextView -> DINIZ
+* :ballot_box_with_check: Denunciar Ticket, por nome indevido, falsificação(abre uma aba de e-mail do Google para enviar e-mail para os desenvolvedores) DINIZ
+* :ballot_box_with_check: Splash Screen BRUNAO
+* :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) DINIZ
+* :ballot_box_with_check: Categorias de Tickets BRUNO
+* :ballot_box_with_check:  Refatorar MVC/Codigo ANA
+* :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas ANA
 * :ballot_box_with_check: Deploy Continuo Google Play
 
 ## Sprint 3
