@@ -361,7 +361,7 @@ Para que meus amigos possam visualizar o ticket
 Deve ser possível compartilhar com mais de uma pessoa por vez no caso de mensagens por whatsapp
 
 
-### US 18 - Denunciar Ticket
+### US18 - Denunciar Ticket
 
 **Como** Usuário
 
@@ -371,7 +371,7 @@ Para que o ticket seja removido
 **Critérios de aceitação:**
 Deve abrir uma janela de email para realizar a denúncia
 
-### US 19 - Curtir/Salvar Ticket
+### US19 - Curtir/Salvar Ticket
 
 **Como** Usuário
 
@@ -380,3 +380,17 @@ Para que ele fique salvo e disponível para visualizar na minha conta
 
 **Critérios de aceitação:**
 * O ticket deve ficar disponível para ser visualizado na aba anúncios salvos
+
+## US20 - Login Facebook
+
+**Como** Usuário
+
+**Desejo** Realizar o login com os dados da minha conta no Facebook
+Para que eu não precise criar uma conta no APP
+
+## US21 - Login Google
+
+**Como** Usuário
+
+**Desejo** Realizar o login com os dados da minha conta no Google
+Para que eu não precise criar uma conta no APP
