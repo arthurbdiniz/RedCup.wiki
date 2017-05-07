@@ -71,3 +71,11 @@ Para que eu possa comprar
 * Verificar se o usuário está logado;
 
 ### Retrospectiva
+
+| Gostei | Gostaria |
+|--------|----------|
+|Baixa curva de aprendizado da Linguagem| Melhor acompanhamento do Scrum Master|
+|Pareamento| Maior celeridade por parte do Scrum Master na documentação|
+|Aprender git| Que não houvesse conflito|
+|Interação entre os membros| Quenão houvesse desistência de membros |
+|Travis|                ||
