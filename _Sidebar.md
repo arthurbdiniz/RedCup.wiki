@@ -1,21 +1,31 @@
 # RedCup
 
-
-
-
-
 ## Ponto de Controle 01
 
 * :white_check_mark: [Descrição Projeto](https://github.com/arthurbdiniz/RedCup/wiki/Descri%C3%A7%C3%A3o)
 * :white_check_mark: [Metodologia](https://github.com/arthurbdiniz/RedCup/wiki/Metodologia)
-* :white_check_mark: [Pruduct Backlog](https://github.com/arthurbdiniz/RedCup/wiki/Product Backlog)
+* :white_check_mark: [Pruduct Backlog](https://github.com/arthurbdiniz/RedCup/wiki/Product-Backlog)
 * :white_check_mark: [Canvas](https://github.com/arthurbdiniz/RedCup/wiki/Canvas)
 * :white_check_mark: [Cronograma](https://github.com/arthurbdiniz/RedCup/wiki/Cronograma)
 
 
 ## Ponto de Controle 02
 
+* :ballot_box_with_check: [TODO](https://github.com/arthurbdiniz/RedCup/wiki/TODO)
+* :ballot_box_with_check: [Plane Sprint]()
+* :ballot_box_with_check: [Prototipo](https://github.com/arthurbdiniz/RedCup/wiki/Prot%C3%B3tipo)
+* :ballot_box_with_check: [Diagrama de Classe]()
+* :ballot_box_with_check: [Burn Down]()
+* :ballot_box_with_check: [Quadro de Pareamento]()
+* :ballot_box_with_check: [Velocity]()
+
 
 
 ## Sprints
--->
+* [Sprint 0](https://github.com/arthurbdiniz/RedCup/wiki/Sprint0)
+* [Sprint 1]()
+* [Sprint 2]()
+* [Sprint 3]()
+* [Sprint 4]()
+* [Sprint 5]()
+* [Sprint 6]()
