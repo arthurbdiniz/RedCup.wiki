@@ -20,13 +20,13 @@
 * :ballot_box_with_check: Login com Facebook BRUNO
 * :ballot_box_with_check: Compartilhar Ticket DINIZ
 * :ballot_box_with_check: Esconder a NavBar ao dar scroll BRUNO
-* :ballot_box_with_check: Esconder a Floating Button ao dar scroll DINIZ
+* :white_check_mark: Esconder a Floating Button ao dar scroll DINIZ
 * :ballot_box_with_check: Verificar Se a data do evento foi colocada BRUNO
 * :white_check_mark: Aumentar botao de Data e deixar a view do que foi inserido embaixo do Botao DINIZ
 * :white_check_mark: Formatar Field CEP (xxxxx-xxx) ->DINIZ
 * :white_check_mark: Ao ser Digtado o CEP Mostrar a localização do Endereço logo embaixo em uma TextView -> DINIZ
 * :ballot_box_with_check: Denunciar Ticket, por nome indevido, falsificação(abre uma aba de e-mail do Google para enviar e-mail para os desenvolvedores) DINIZ
-* :ballot_box_with_check: Splash Screen BRUNAO
+* :white_check_mark:  Splash Screen BRUNAO
 * :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) DINIZ
 * :ballot_box_with_check: Categorias de Tickets BRUNO
 * :ballot_box_with_check:  Refatorar MVC/Codigo ANA
