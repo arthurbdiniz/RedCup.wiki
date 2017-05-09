@@ -25,7 +25,7 @@
 * :white_check_mark: Aumentar botao de Data e deixar a view do que foi inserido embaixo do Botao DINIZ
 * :white_check_mark: Formatar Field CEP (xxxxx-xxx) ->DINIZ
 * :white_check_mark: Ao ser Digtado o CEP Mostrar a localização do Endereço logo embaixo em uma TextView -> DINIZ
-* :ballot_box_with_check: Denunciar Ticket, por nome indevido, falsificação(abre uma aba de e-mail do Google para enviar e-mail para os desenvolvedores) DINIZ
+* :white_check_mark: Denunciar Ticket, por nome indevido, falsificação(abre uma aba de e-mail do Google para enviar e-mail para os desenvolvedores) DINIZ
 * :white_check_mark:  Splash Screen BRUNAO
 * :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) DINIZ
 * :ballot_box_with_check: Categorias de Tickets BRUNO
