@@ -25,12 +25,13 @@
 * :white_check_mark:      Ao ser Digtado o CEP Mostrar a localização do Endereço logo embaixo em uma TextView
 * :white_check_mark:      Denunciar Ticket, por nome indevido, falsificação
 * :white_check_mark:      Splash Screen BRUNAO
+* :white_check_mark:      Abrir App na google play para avaliação DINIZ
 * :ballot_box_with_check: Esconder a NavBar ao dar scroll BRUNO
-* :ballot_box_with_check: Abrir App na google play para avaliação DINIZ
 * :ballot_box_with_check: Melhorar Design Splash Screen DINIZ
 * :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) DINIZ
 * :ballot_box_with_check: Categorias de Tickets BRUNO
 * :ballot_box_with_check: Refatorar MVC/Codigo ANA
+**FINALIZACAO
 * :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas ANA
 * :ballot_box_with_check: Deploy Continuo Google Play
 
