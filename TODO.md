@@ -16,10 +16,10 @@
 
 ## Sprint 2
 
-* :ballot_box_with_check: Login com Google DINIZ
-* :ballot_box_with_check: Login com Facebook BRUNO
-* :white_check_mark:      Compartilhar Ticket DINIZ
+
+* :white_check_mark:      Compartilhar Ticket 
 * :ballot_box_with_check: Esconder a NavBar ao dar scroll BRUNO
+* :ballot_box_with_check: Abrir App na google play para avaliação
 * :white_check_mark:      Esconder a Floating Button ao dar scroll DINIZ
 * :white_check_mark:      Verificar Se a data do evento foi colocada BRUNO
 * :white_check_mark:      Aumentar botao de Data e deixar a view do que foi inserido embaixo do Botao DINIZ
@@ -45,6 +45,8 @@
 
 
 ## Sprint 4
+* :ballot_box_with_check: Login com Google corrigir bugs
+* :ballot_box_with_check: Login com Facebook 
 * :ballot_box_with_check: Chat do App
 * :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
 * :ballot_box_with_check: Deploy Continuo Google Play
