@@ -30,8 +30,9 @@
 * :ballot_box_with_check: Melhorar Design Splash Screen DINIZ
 * :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) DINIZ
 * :ballot_box_with_check: Categorias de Tickets BRUNO
-* :ballot_box_with_check: Refatorar MVC/Codigo ANA
+
 ### Finalizacao
+* :ballot_box_with_check: Refatorar MVC/Codigo ANA
 * :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas ANA
 * :ballot_box_with_check: Deploy Continuo Google Play
 
