@@ -26,7 +26,7 @@
 * :white_check_mark:      Denunciar Ticket, por nome indevido, falsificação
 * :white_check_mark:      Splash Screen BRUNAO
 * :white_check_mark:      Abrir App na google play para avaliação DINIZ
-* :ballot_box_with_check: Trocar ListwView por RecycleView
+* :ballot_box_with_check: Trocar ListView por RecycleView
 * :ballot_box_with_check: Esconder a NavBar ao dar scroll BRUNO
 * :ballot_box_with_check: Melhorar Design Splash Screen DINIZ
 * :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) DINIZ
