@@ -38,7 +38,7 @@
 * :ballot_box_with_check: Deploy Continuo Google Play
 
 ## Sprint 3
-* :ballot_box_with_check: Abrir App na google play para avaliação
+* :ballot_box_with_check: Formatar campo de Preco( não deixar um valor muito grande e deixar ex: 100,00)
 * :ballot_box_with_check: Curtir/Salvar um ticket
 * :ballot_box_with_check: Filtro de Ticket
 * :ballot_box_with_check: Armazenar Foto Ticket
