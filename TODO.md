@@ -19,7 +19,7 @@
 
 * :white_check_mark:      Compartilhar Ticket 
 * :white_check_mark:      Esconder a Floating Button ao dar scroll 
-* :white_check_mark:      Verificar Se a data do evento foi colocada BRUNO
+* :white_check_mark:      Verificar Se a data do evento foi colocada 
 * :white_check_mark:      Aumentar botao de Data e deixar a view do que foi inserido embaixo do Botao 
 * :white_check_mark:      Formatar Field CEP (xxxxx-xxx) 
 * :white_check_mark:      Ao ser Digtado o CEP Mostrar a localização do Endereço logo embaixo em uma TextView
@@ -33,8 +33,8 @@
 * :white_check_mark:      Fazer teste da Funcionalidades Implementadas
 
 ## Sprint 3
-* :ballot_box_with_check: Refatorar MVC/Codigo ANA
-* :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) DINIZ
+* :ballot_box_with_check: Refatorar MVC/Codigo 
+* :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) 
 * :ballot_box_with_check: Formatar campo de Preco( não deixar um valor muito grande e deixar ex: 100,00)
 * :ballot_box_with_check: Curtir/Salvar um ticket
 * :ballot_box_with_check: Armazenar Foto Ticket
