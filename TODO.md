@@ -36,12 +36,12 @@
 * :ballot_box_with_check: Refatorar MVC/Codigo 
 * :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) 
 * :ballot_box_with_check: Formatar campo de Preco( não deixar um valor muito grande e deixar ex: 100,00)
-* :ballot_box_with_check: Curtir/Salvar um ticket
 * :ballot_box_with_check: Armazenar Foto Ticket
 * :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
 * :ballot_box_with_check: Deploy Continuo Google Play
 
 ## Sprint 4
+* :ballot_box_with_check: Curtir/Salvar um ticket
 * :ballot_box_with_check: Filtro de Ticket
 * :ballot_box_with_check: Adds/ Anuncios
 * :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
