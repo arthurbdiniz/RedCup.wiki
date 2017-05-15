@@ -30,7 +30,7 @@
 * :white_check_mark:      Esconder a NavBar ao dar scroll 
 * :white_check_mark:      Melhorar Design Splash Screen 
 * :white_check_mark:      Categorias de Tickets 
-* :white_check_mark:      Fazer teste da Funcionalidades Implementadas ANA
+* :white_check_mark:      Fazer teste da Funcionalidades Implementadas
 
 
 ## Sprint 3
