@@ -35,6 +35,7 @@
 ## Sprint 3
 * :ballot_box_with_check: Refatorar MVC/Codigo 
 * :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) 
+* :ballot_box_with_check: Criar site para Termos de Uso e Politica de Privacidade
 * :ballot_box_with_check: Formatar campo de Preco( não deixar um valor muito grande e deixar ex: 100,00)
 * :ballot_box_with_check: Armazenar Foto Ticket
 * :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
