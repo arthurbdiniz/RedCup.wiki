@@ -6,6 +6,10 @@ A visão que tivemos é que, atualmente não possui uma plataforma própria para
 O projeto foi desenvolvido primeiramente para plataforma android, feito com o auxílio da ferramenta android Studio,  sendo facilmente expansível para web, podendo ser de fácil acesso para qualquer pessoa.
 </p>
 
+[Google Play Store](https://play.google.com/store/apps/details?id=com.arthur.redcup&hl=pt-br)
+
+[Política de Privacidade](https://github.com/arthurbdiniz/RedCup/wiki/PoliticadePrivacidade)
+
 ## Equipe
 ### Desenvolvimento
 |               Nome               |               Email               |       GitHub       |
@@ -14,4 +18,3 @@ O projeto foi desenvolvido primeiramente para plataforma android, feito com o au
 |       Arthur Barbosa Diniz       | [arthurbdiniz@gmail.com]()    |  [@arthurbdiniz](https://github.com/arthurbdiniz) |
 |      Bruno Oliveira Dantas       | [oliveiradantas96@gmail.com]()|   [@BrunoOliveiraDantas](https://github.com/BrunoOliveiraDantas)  |
 | Nicacio Arruda Bezerra Neto      | [nicacionetobsb@gmail.com]()     |   [@nicacioneto](https://github.com/nicacioneto)   |
->>>>>>> 6d47feef5297f458f5a02a4f53f7e2a0276f14d9

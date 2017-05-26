@@ -1,5 +1,10 @@
 # RedCup
 
+[Google Play Store](https://play.google.com/store/apps/details?id=com.arthur.redcup&hl=pt-br)
+
+[Política de Privacidade](https://github.com/arthurbdiniz/RedCup/wiki/PoliticadePrivacidade)
+
+
 ## Ponto de Controle 01
 
 * :white_check_mark: [Descrição Projeto](https://github.com/arthurbdiniz/RedCup/wiki/Descri%C3%A7%C3%A3o)
