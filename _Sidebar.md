@@ -12,6 +12,7 @@
 * :white_check_mark: [Pruduct Backlog](https://github.com/arthurbdiniz/RedCup/wiki/Product-Backlog)
 * :white_check_mark: [Canvas](https://github.com/arthurbdiniz/RedCup/wiki/Canvas)
 * :white_check_mark: [Cronograma](https://github.com/arthurbdiniz/RedCup/wiki/Cronograma)
+[Video] (https://www.youtube.com/watch?v=Ls4KVxiy1gg)
 
 
 ## Ponto de Controle 02
@@ -23,6 +24,7 @@
 * :ballot_box_with_check: [Burn Down]()
 * :ballot_box_with_check: [Quadro de Pareamento]()
 * :ballot_box_with_check: [Velocity]()
+[Video] (https://www.youtube.com/watch?v=KQgMYIqD6JI&t=34s)
 
 
 
