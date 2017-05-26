@@ -23,7 +23,7 @@
 * :white_check_mark:      [Prototipo](https://github.com/arthurbdiniz/RedCup/wiki/Prot%C3%B3tipo)
 * :ballot_box_with_check: [Diagrama de Classe]()
 * :ballot_box_with_check: [Burn Down]()
-* :ballot_box_with_check: [Quadro de Pareamento]()
+* :ballot_box_with_check: [Quadro de Conhecimento]()
 * :ballot_box_with_check: [Velocity]()
 
 [Video](https://www.youtube.com/watch?v=KQgMYIqD6JI&t=34s)
