@@ -18,7 +18,7 @@
 
 ## Ponto de Controle 02
 
-* :ballot_box_with_check: [Plane Sprint](https://github.com/arthurbdiniz/RedCup/wiki/TODO)
+* :white_check_mark:      [Plane Sprint](https://github.com/arthurbdiniz/RedCup/wiki/TODO)
 * :white_check_mark:      [Prototipo](https://github.com/arthurbdiniz/RedCup/wiki/Prot%C3%B3tipo)
 * :ballot_box_with_check: [Diagrama de Classe]()
 * :ballot_box_with_check: [Burn Down]()
