@@ -6,6 +6,7 @@
 |:-----------------------------:|
 | US15 - Filtros de pesquisa    |
 | US20 - Login Facebook         |
+| US16 - Curtir/Salvar Ticket   |
 | TS03 - Refatoração            |
 
 
@@ -37,6 +38,17 @@ Preço máximo, mínimo, data início, data fim, categoria, cidade
 **Desejo** Realizar o login com os dados da minha conta no Facebook
 Para que eu não precise criar uma conta no APP
 
+### US 16 - Curtir/Salvar Ticket
+
+**Como** Usuário
+
+**Desejo** Curtir um ticket
+Para que ele fique salvo e disponível para visualizar na minha conta
+
+**Critérios de aceitação:**
+* O ticket deve ficar disponível para ser visualizado na aba anúncios salvos
+
+* Verificar se o usuário está logado;
 
 
 ### Retrospectiva
