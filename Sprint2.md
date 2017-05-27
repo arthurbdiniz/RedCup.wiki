@@ -5,7 +5,9 @@
 
 |       Backlog da Sprint       |
 |:-----------------------------:|
-| US17 - Compartilhar Ticket CEP  |
+| US08 - Imagem de perfil       |
+| US04 - Solicitar troca ou recuperação de senha |
+| US17 - Compartilhar Ticket  |
 | US18 - Denunciar ticket  |
 | US20 - Login com Facebook  |
 | US21 - Login com Google    |
@@ -21,6 +23,18 @@
 | Time de desenvolvimento | Equipe RedCup   |
 
 ## 1.3 Histórias
+
+### US07 - Inserção de imagens no anúncio
+
+**Como Usuário**
+
+**Desejo** inserir imagem do ticket Para que eu possa mostrar o ticket
+
+**Critérios de aceitação:**
+
+O aplicativo deve possuir acesso a câmera ou galeria;
+Verificar se o usuário está logado;
+
 
 ### US17 - Compartilhar Ticket
 
