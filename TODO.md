@@ -34,13 +34,15 @@
 
 ## Sprint 3
 * :white_check_mark:      Refatorar MVC/Codigo 
-* :ballot_box_with_check: Activity Perfil(ver Seus tickets Anunciados, trocar senha, etc) 
+* :white_check_mark:      Activity Perfil( trocar senha, trocar email etc)
+* :white_check_mark:      Activity Meus tickets
+* :white_check_mark:      Activity Tickets salvos
 * :ballot_box_with_check: Termos de Uso
 * :white_check_mark:      Politica de Privacidade
-* :ballot_box_with_check: Formatar campo de Preco( não deixar um valor muito grande e deixar ex: 100,00)
+* :white_check_mark:      Formatar campo de Preco( não deixar um valor muito grande e deixar ex: 100,00)
 * :white_check_mark:      Armazenar Foto Ticket
 * :white_check_mark:      Armazenar Foto Perfil
-* :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
+* :white_check_mark:      Fazer teste da Funcionalidades Implementadas
 * :ballot_box_with_check: Deploy Continuo Google Play
 
 ## Sprint 4
