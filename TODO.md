@@ -39,6 +39,7 @@
 * :white_check_mark:      Politica de Privacidade
 * :ballot_box_with_check: Formatar campo de Preco( não deixar um valor muito grande e deixar ex: 100,00)
 * :white_check_mark:      Armazenar Foto Ticket
+* :white_check_mark:      Armazenar Foto Perfil
 * :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
 * :ballot_box_with_check: Deploy Continuo Google Play
 
@@ -51,9 +52,7 @@
 * :ballot_box_with_check: Deploy Continuo Google Play
 
 ## Sprint 5
-* :ballot_box_with_check: Login com Google corrigir bugs
 * :ballot_box_with_check: Login com Facebook 
-* :ballot_box_with_check: Chat do App
 * :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
 * :ballot_box_with_check: Deploy Continuo Google Play
 
