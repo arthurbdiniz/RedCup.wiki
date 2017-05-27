@@ -1,18 +1,17 @@
 # 1. Planejamento da Sprint
 
 ## 1.1 Backlog da Sprint
+Nessa Sprint, além das histórias de usuário convencionais, também foram adicionadas algumas histórias técnicas
 
 
 |       Backlog da Sprint       |
 |:-----------------------------:|
-| US08 - Imagem de perfil       |
-| US04 - Solicitar troca ou recuperação de senha |
-| US17 - Compartilhar Ticket  |
-| US18 - Denunciar ticket  |
-| US20 - Login com Facebook  |
-| US21 - Login com Google    |
-| TS03 - Refatoração  |
-
+| US11 - Ligação    |
+| US12 - SMS        |
+| US05 - Localização CEP         |
+| US06 - Campo de pesquisa       |
+| TS01 - Integração Contínua     |
+| TS02 - Deploy Google Play      |
 
 
 ## 1.2 Papéis
@@ -24,49 +23,64 @@
 
 ## 1.3 Histórias
 
-### US07 - Inserção de imagens no anúncio
 
-**Como Usuário**
-
-**Desejo** inserir imagem do ticket Para que eu possa mostrar o ticket
-
-**Critérios de aceitação:**
-
-O aplicativo deve possuir acesso a câmera ou galeria;
-Verificar se o usuário está logado;
-
-### US08 - Imagem de perfil
+### US11 - Ligação
 
 **Como** Usuário
 
-**Desejo** inserir uma foto de perfil
-Para que eu possa ser identificado facilmente
+**Desejo** Realizar uma ligação para o vendedor do ticket
+Para que eu possa me comunicar com ele
 
 **Critérios de aceitação:**
-* O aplicativo deve possuir acesso a câmera ou galeria;
-* Verificar se o usuário está logado;
+* Verificar se o vendedor cadastrou o número de telefone;
 
-
-### US17 - Compartilhar Ticket
+### US12 - SMS
 
 **Como** Usuário
 
-**Desejo** Compartilhar ticket em minhas mídias sociais (Facebook, Whatsapp, Telegram , etc),
-Para que meus amigos possam visualizar o ticket
+**Desejo** Realizar enviar um SMS para o vendedor do ticket
+Para que eu possa me comunicar com ele
 
 **Critérios de aceitação:**
-Deve ser possível compartilhar com mais de uma pessoa por vez no caso de mensagens por whatsapp
+* Verificar se o vendedor cadastrou o número de telefone;
 
-
-### US18 - Denunciar Ticket
+### US13 - Localização CEP
 
 **Como** Usuário
 
-**Desejo** Denunciar ticket por nome indevido ou falsificação
-Para que o ticket seja removido
+**Desejo** Que ao inserir meu CEP o aplicativo automaticamente busque e salve minha localização
+Pare que o comprador me encontre
 
 **Critérios de aceitação:**
-Deve abrir uma janela de email para realizar a denúncia
+* Verificar se o CEP informado é valido ou não
+
+### US14 - Campo de Pesquisa
+
+**Como** Usuário
+
+**Desejo** Buscar por um ticket através de um campo de pesquisa
+Para que eu possa encontrar o ticket pelo título
+
+**Critérios de aceitação:**
+* Não permitir que as pesquisas sejam burladas por falsas tags de busca
+
+### TS01 - Integração Contínua
+
+**Como** Desenvolvedor
+
+**Desejo** Promover a integração contínua do meu App
+Para que eu possa verificar a estabilidade de cada versão
+
+**Critérios de aceitação:**
+* A integração contínua deve ser feita com o Travis e deve rodar os testes automaticamente
+
+
+### TS02 - Deploy Google Play
+
+**Como** desenvolvedores
+
+**Desejo** Realizar o deploy do App na loja da GooglePlay
+Para que o APP fique disponível para download
 
 
 ### Retrospectiva
