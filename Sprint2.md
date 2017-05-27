@@ -5,7 +5,6 @@
 
 |       Backlog da Sprint       |
 |:-----------------------------:|
-
 | US17 - Compartilhar Ticket CEP  |
 | US18 - Denunciar ticket  |
 | US20 - Login com Facebook  |
