@@ -1,5 +1,9 @@
 # Canvas
 
+
+![Canvas](https://github.com/arthurbdiniz/RedCup/wiki/images/Canvas.png)
+
+
 ## Justificativa
 
 <p align="justify"> &emsp;&emsp;Ausência de  uma ferramenta eficiente para a revenda de ingressos.</p>
@@ -109,7 +113,7 @@ Uso de um banco de dados para a redução de custos de implementação
  no aplicativo;
 * O sistema deverá acessar a câmera ou a galeria de fotos, para que o usuário adicione imagens dos tickets no anúncio;
 * O sistema deverá ser implementado em java;
-* O sistema deverá ser capaz de excluir usuários como bem entender; 
+* O sistema deverá ser capaz de excluir usuários como bem entender;
 * E poderá excluir anúncios que seja impróprios ou que não siga o padrão do aplicativo;
 
 
@@ -118,9 +122,3 @@ Uso de um banco de dados para a redução de custos de implementação
 
 <p align="justify"> &emsp;&emsp;  Desenvolvedores e possíveis clientes
  </p>
-
-
-
-
-
-
