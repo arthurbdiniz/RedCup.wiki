@@ -10,6 +10,8 @@ Nessa Sprint, além das histórias de usuário convencionais, também foram adic
 | US12 - SMS        |
 | US05 - Localização CEP         |
 | US06 - Campo de pesquisa       |
+| US17 - Compartilhar Ticket     |
+| US18 - Denunciar ticket        |
 | TS01 - Integração Contínua     |
 | TS02 - Deploy Google Play      |
 
@@ -81,6 +83,31 @@ Para que eu possa verificar a estabilidade de cada versão
 
 **Desejo** Realizar o deploy do App na loja da GooglePlay
 Para que o APP fique disponível para download
+
+### US17 - Compartilhar Ticket
+
+**Como** Usuário
+
+**Desejo** Compartilhar ticket em minhas mídias sociais (Facebook, Whatsapp, Telegram , etc),
+Para que meus amigos possam visualizar o ticket
+
+**Critérios de aceitação:**
+Deve ser possível compartilhar com mais de uma pessoa por vez no caso de mensagens por whatsapp
+
+
+### US 18 - Denunciar Ticket
+
+**Como** Usuário
+
+**Desejo** Denunciar ticket por no## US17 - Compartilhar Ticket
+
+**Como** Usuário
+
+**Desejo** Compartilhar ticket em minhas mídias sociais (Facebook, Whatsapp, Telegram , etc),
+Para que meus amigos possam visualizar o ticket
+
+**Critérios de aceitação:**
+Deve ser possível compartilhar com mais de uma pessoa por vez no caso de mensagens por whatsapp
 
 
 ### Retrospectiva

@@ -5,13 +5,9 @@
 
 |       Backlog da Sprint       |
 |:-----------------------------:|
+| US07 - Inserção de imagens no anúncio |
 | US08 - Imagem de perfil       |
 | US04 - Solicitar troca ou recuperação de senha |
-| US17 - Compartilhar Ticket  |
-| US18 - Denunciar ticket  |
-| US20 - Login com Facebook  |
-| US21 - Login com Google    |
-| TS03 - Refatoração  |
 
 
 

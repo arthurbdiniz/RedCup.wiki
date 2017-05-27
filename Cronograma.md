@@ -1,1 +1,1 @@
-![redcup](https://github.com/arthurbdiniz/RedCup/wiki/images/RedCup.png)
+![redcup](https://github.com/arthurbdiniz/RedCup/wiki/images/Cronograma.png)

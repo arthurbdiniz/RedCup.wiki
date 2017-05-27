@@ -218,28 +218,10 @@ Para que o ticket seja removido
 Deve abrir uma janela de email para realizar a denúncia
 
 
-### US19 - Chat
-
-**Como** Usuário
-
-**Desejo** me comunicar com os usuários do aplicativo através de um chat
-Para que eu possa trocar mensagens com os usuários em tempo real
-
-**Critérios de aceitação:**
-* O chat deve permitir a visualização do status dos participantes
-* O chat deve armazenar as mensagens trocadas
-
 
 ## US20 - Login Facebook
 
 **Como** Usuário
 
 **Desejo** Realizar o login com os dados da minha conta no Facebook
-Para que eu não precise criar uma conta no APP
-
-## US21 - Login Google
-
-**Como** Usuário
-
-**Desejo** Realizar o login com os dados da minha conta no Google
 Para que eu não precise criar uma conta no APP
