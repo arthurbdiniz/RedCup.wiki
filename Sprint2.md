@@ -68,19 +68,6 @@ Para que o ticket seja removido
 **Critérios de aceitação:**
 Deve abrir uma janela de email para realizar a denúncia
 
-## US20 - Login Facebook
-
-**Como** Usuário
-
-**Desejo** Realizar o login com os dados da minha conta no Facebook
-Para que eu não precise criar uma conta no APP
-
-## US21 - Login Google
-
-**Como** Usuário
-
-**Desejo** Realizar o login com os dados da minha conta no Google
-Para que eu não precise criar uma conta no APP
 
 ### Retrospectiva
 
