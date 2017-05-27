@@ -43,27 +43,6 @@ Para que eu possa ser identificado facilmente
 * Verificar se o usuário está logado;
 
 
-### US17 - Compartilhar Ticket
-
-**Como** Usuário
-
-**Desejo** Compartilhar ticket em minhas mídias sociais (Facebook, Whatsapp, Telegram , etc),
-Para que meus amigos possam visualizar o ticket
-
-**Critérios de aceitação:**
-Deve ser possível compartilhar com mais de uma pessoa por vez no caso de mensagens por whatsapp
-
-
-### US18 - Denunciar Ticket
-
-**Como** Usuário
-
-**Desejo** Denunciar ticket por nome indevido ou falsificação
-Para que o ticket seja removido
-
-**Critérios de aceitação:**
-Deve abrir uma janela de email para realizar a denúncia
-
 
 ### Retrospectiva
 
