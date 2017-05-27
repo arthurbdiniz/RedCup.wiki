@@ -6,18 +6,17 @@
 
 
 ## Ponto de Controle 01
-
+* [Video](https://www.youtube.com/watch?v=Ls4KVxiy1gg)
 * :white_check_mark: [Descrição Projeto](https://github.com/arthurbdiniz/RedCup/wiki/Descri%C3%A7%C3%A3o)
 * :white_check_mark: [Metodologia](https://github.com/arthurbdiniz/RedCup/wiki/Metodologia)
 * :white_check_mark: [Pruduct Backlog](https://github.com/arthurbdiniz/RedCup/wiki/Product-Backlog)
 * :white_check_mark: [Canvas](https://github.com/arthurbdiniz/RedCup/wiki/Canvas)
 * :white_check_mark: [Cronograma](https://github.com/arthurbdiniz/RedCup/wiki/Cronograma)
 
-[Video](https://www.youtube.com/watch?v=Ls4KVxiy1gg)
 
 
 ## Ponto de Controle 02
-
+* [Video](https://www.youtube.com/watch?v=KQgMYIqD6JI&t=34s)
 * :white_check_mark:      [Plane Sprint](https://github.com/arthurbdiniz/RedCup/wiki/TODO)
 * :white_check_mark:      [Prototipo](https://github.com/arthurbdiniz/RedCup/wiki/Prot%C3%B3tipo)
 * :ballot_box_with_check: [Diagrama de Classe]()
@@ -25,7 +24,7 @@
 * :ballot_box_with_check: [Quadro de Conhecimento]()
 * :ballot_box_with_check: [Velocity]()
 
-[Video](https://www.youtube.com/watch?v=KQgMYIqD6JI&t=34s)
+
 
 
 
