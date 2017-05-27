@@ -35,6 +35,17 @@
 O aplicativo deve possuir acesso a câmera ou galeria;
 Verificar se o usuário está logado;
 
+### US08 - Imagem de perfil
+
+**Como** Usuário
+
+**Desejo** inserir uma foto de perfil
+Para que eu possa ser identificado facilmente
+
+**Critérios de aceitação:**
+* O aplicativo deve possuir acesso a câmera ou galeria;
+* Verificar se o usuário está logado;
+
 
 ### US17 - Compartilhar Ticket
 
