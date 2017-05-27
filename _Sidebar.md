@@ -32,7 +32,7 @@
 ## Sprints
 * [Sprint 0](https://github.com/arthurbdiniz/RedCup/wiki/Sprint0)
 * [Sprint 1](https://github.com/arthurbdiniz/RedCup/wiki/Sprint1)
-* [Sprint 2]()
+* [Sprint 2](https://github.com/arthurbdiniz/RedCup/wiki/Sprint2)
 * [Sprint 3]()
 * [Sprint 4]()
 * [Sprint 5]()
