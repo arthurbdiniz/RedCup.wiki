@@ -6,7 +6,8 @@ A visão que tivemos é que, atualmente não possui uma plataforma própria para
 O projeto foi desenvolvido primeiramente para plataforma android, feito com o auxílio da ferramenta android Studio,  sendo facilmente expansível para web, podendo ser de fácil acesso para qualquer pessoa.
 </p>
 
-[![Google Play Store](https://cloud.githubusercontent.com/assets/18387694/26550232/14595440-4453-11e7-9cb1-7c075488e3be.png)](https://play.google.com/store/apps/details?id=com.arthur.redcup&hl=pt-br)
+[![Google Play Store](https://cloud.githubusercontent.com/assets/18387694/26550346/b622112c-4453-11e7-817e-7e79be0a8a9a.png)](https://play.google.com/store/apps/details?id=com.arthur.redcup&hl=pt-br)
+
 
 [Política de Privacidade](https://github.com/arthurbdiniz/RedCup/wiki/PoliticadePrivacidade)
 
