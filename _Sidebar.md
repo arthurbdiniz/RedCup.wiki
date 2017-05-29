@@ -21,7 +21,7 @@
 * :white_check_mark:      [Prototipo](https://github.com/arthurbdiniz/RedCup/wiki/Prot%C3%B3tipo)
 * :ballot_box_with_check: [Diagrama de Classe]()
 * :ballot_box_with_check: [Burn Down]()
-* :white_check_mark       [Quadro de Conhecimento](https://github.com/arthurbdiniz/RedCup/wiki/Quadro-de-Conhecimento)
+* :white_check_mark:      [Quadro de Conhecimento](https://github.com/arthurbdiniz/RedCup/wiki/Quadro-de-Conhecimento)
 * :ballot_box_with_check: [Velocity]()
 
 
