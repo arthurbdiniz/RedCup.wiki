@@ -1,9 +1,8 @@
 # RedCup
 
-[![Google Play Store](https://cloud.githubusercontent.com/assets/18387694/26550346/b622112c-4453-11e7-817e-7e79be0a8a9a.png)](https://play.google.com/store/apps/details?id=com.arthur.redcup&hl=pt-br)
+[![Google Play Store](https://cloud.githubusercontent.com/assets/18387694/26550420/0be250f4-4454-11e7-8f4c-beabcd53734d.png)](https://play.google.com/store/apps/details?id=com.arthur.redcup&hl=pt-br)
 
 [Política de Privacidade](https://github.com/arthurbdiniz/RedCup/wiki/PoliticadePrivacidade)
-
 
 ## Ponto de Controle 01
 * :video_camera:     [Video](https://www.youtube.com/watch?v=Ls4KVxiy1gg)
