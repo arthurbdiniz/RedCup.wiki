@@ -18,7 +18,7 @@
 * :video_camera:          [Video](https://www.youtube.com/watch?v=KQgMYIqD6JI&t=34s)
 * :white_check_mark:      [Plane Sprint](https://github.com/arthurbdiniz/RedCup/wiki/TODO)
 * :white_check_mark:      [Prototipo](https://github.com/arthurbdiniz/RedCup/wiki/Prot%C3%B3tipo)
-* :ballot_box_with_check: [Diagrama de Classe](https://github.com/arthurbdiniz/RedCup/wiki/Diagrama-de-Classe)
+* :hammer:                [Diagrama de Classe](https://github.com/arthurbdiniz/RedCup/wiki/Diagrama-de-Classe)
 * :white_check_mark:      [Quadro de Conhecimento](https://github.com/arthurbdiniz/RedCup/wiki/Quadro-de-Conhecimento)
 * :ballot_box_with_check: [Burn Down]()
 * :ballot_box_with_check: [Velocity]()
