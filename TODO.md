@@ -48,7 +48,7 @@
 ## Sprint 4
 * :ballot_box_with_check: Curtir/Salvar um ticket
 * :ballot_box_with_check: Filtro de Ticket
-* :ballot_box_with_check: Adds/ Anuncios
+* :white_check_mark:      Adds/ Anuncios
 * :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
 * :ballot_box_with_check: Refatorar/Otimizar codigo
 * :ballot_box_with_check: Deploy Continuo Google Play
