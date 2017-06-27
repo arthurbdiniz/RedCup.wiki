@@ -35,3 +35,4 @@
 * [Sprint 2](https://github.com/arthurbdiniz/RedCup/wiki/Sprint2)
 * [Sprint 3](https://github.com/arthurbdiniz/RedCup/wiki/Sprint3)
 * [Sprint 4](https://github.com/arthurbdiniz/RedCup/wiki/Sprint4)
+* [Sprint 5](https://github.com/arthurbdiniz/RedCup/wiki/Sprint5)
