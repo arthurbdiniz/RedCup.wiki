@@ -6,6 +6,8 @@
 
 [Termos de Uso](https://github.com/arthurbdiniz/RedCup/wiki/Termos-de-Uso)
 
+[Termos de Uso](https://github.com/arthurbdiniz/RedCup/wiki/D%C3%BAvidas-Frequentes)
+
 ## Ponto de Controle 01
 * :video_camera:     [Video](https://www.youtube.com/watch?v=Ls4KVxiy1gg)
 * :white_check_mark: [Descrição Projeto](https://github.com/arthurbdiniz/RedCup/wiki/Descri%C3%A7%C3%A3o)
