@@ -54,8 +54,8 @@
 * :ballot_box_with_check: Deploy Continuo Google Play
 
 ## Sprint 5
-* :ballot_box_with_check: Login com Facebook 
-* :ballot_box_with_check: Fazer teste da Funcionalidades Implementadas
+* :white_check_mark: Filtro de Ticket
+* :white_check_mark: Fazer teste da Funcionalidades Implementadas
 * :ballot_box_with_check: Deploy Continuo Google Play
+* :white_check_mark: Refatorar/Otimizar codigo
 
-## Sprint 6
